@@ -13,7 +13,7 @@ created: 2026-12-30
 
 An Obsidian vault about making things and looking at them closely, from words to taste. It holds what I need to know to finish a piece of my own, and to say why somebody else's piece works.
 
-> **Status:** 🟨 growing. Every folder has a README. Done: [the domains of creativity](00_CREATIVE/01_domains-of-creativity.md) and the histories of [Words](01_WORD/README.md) and [Sound](02_SOUND/README.md) (2026-12-31). The other domains still hold topics and short notes, and their histories come one at a time.
+> **Status:** 🟨 growing. Every folder has a README. Done: [the domains of creativity](00_CREATIVE/01_domains-of-creativity.md) and the histories of [Words](01_WORD/README.md), [Sound](02_SOUND/README.md) and [Stage](03_STAGE/README.md) (2026-12-31). The other domains still hold topics and short notes, and their histories come one at a time.
 
 ## Pre-flight: set up `~/knowledge_base`
 
@@ -58,7 +58,7 @@ One general folder first, then ten domains, then the packs. The cut between doma
 | [`00_CREATIVE/`](00_CREATIVE/README.md) | all | The domain map, and what every domain shares: ideas, looking closely, interviewing, rights | 🟨 |
 | [`01_WORD/`](01_WORD/README.md) | Words, งานเขียน | Reviews, essays, stories, scripts, wishes. Food and travel writing too | ✅ |
 | [`02_SOUND/`](02_SOUND/README.md) | Sound, ดนตรีและเสียง | Songs, scores, performance, sound design | ✅ |
-| [`03_STAGE/`](03_STAGE/README.md) | Stage, ศิลปะการแสดง | Theatre, dance, โขน, stand-up | 🟨 |
+| [`03_STAGE/`](03_STAGE/README.md) | Stage, ศิลปะการแสดง | Theatre, dance, โขน, stand-up | ✅ |
 | [`04_STILL_IMAGE/`](04_STILL_IMAGE/README.md) | Still image, ภาพนิ่ง | Drawing, painting, print, **photography**, comics | 🟨 |
 | [`05_MOVING_IMAGE/`](05_MOVING_IMAGE/README.md) | Moving image, ภาพเคลื่อนไหว | **Film**, series, animation, video | 🟨 |
 | [`06_OBJECT/`](06_OBJECT/README.md) | Objects, งานปั้นและงานฝีมือ | Sculpture, pottery, carving, textile, jewellery | 🟨 |
