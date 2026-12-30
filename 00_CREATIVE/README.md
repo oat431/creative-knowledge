@@ -61,7 +61,7 @@ For whoever writes the long version, a person or an AI model.
 | Domain | Thai | History |
 |---|---|---|
 | [01 Word](../01_WORD/README.md) | งานเขียน | ✅ |
-| [02 Sound](../02_SOUND/README.md) | ดนตรีและเสียง | 🟨 |
+| [02 Sound](../02_SOUND/README.md) | ดนตรีและเสียง | ✅ |
 | [03 Stage](../03_STAGE/README.md) | ศิลปะการแสดง | 🟨 |
 | [04 Still image](../04_STILL_IMAGE/README.md) | ภาพนิ่ง | 🟨 |
 | [05 Moving image](../05_MOVING_IMAGE/README.md) | ภาพเคลื่อนไหว | 🟨 |
