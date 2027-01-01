@@ -66,7 +66,7 @@ For whoever writes the long version, a person or an AI model.
 | [04 Still image](../04_STILL_IMAGE/README.md) | ภาพนิ่ง | ✅ |
 | [05 Moving image](../05_MOVING_IMAGE/README.md) | ภาพเคลื่อนไหว | ✅ |
 | [06 Object](../06_OBJECT/README.md) | งานปั้นและงานฝีมือ | ✅ |
-| [07 Space](../07_SPACE/README.md) | สถาปัตยกรรม | 🟨 |
+| [07 Space](../07_SPACE/README.md) | สถาปัตยกรรม | ✅ |
 | [08 Useful thing](../08_USEFUL_THING/README.md) | งานออกแบบ | 🟨 |
 | [09 Game](../09_GAME/README.md) | เกม | 🟨 |
 | [10 Taste](../10_TASTE/README.md) | อาหาร | 🟨 |
