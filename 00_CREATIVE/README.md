@@ -32,7 +32,7 @@ The same way as a lineage folder in [occupation-knowledge](https://github.com/oa
 
 ```text
 NN_DOMAIN/
-├── README.md            ← the domain: topics now, the long history later
+├── README.md            ← the domain: its long history
 └── <form>/              ← film, photography, brand: only when a piece needs it
     ├── 00_overview.md   ← what it is, roles, key terms, history
     ├── 00_respond.md    ← how to look or listen closely, and how to judge
@@ -68,5 +68,5 @@ For whoever writes the long version, a person or an AI model.
 | [06 Object](../06_OBJECT/README.md) | งานปั้นและงานฝีมือ | ✅ |
 | [07 Space](../07_SPACE/README.md) | สถาปัตยกรรม | ✅ |
 | [08 Useful thing](../08_USEFUL_THING/README.md) | งานออกแบบ | ✅ |
-| [09 Game](../09_GAME/README.md) | เกม | 🟨 |
-| [10 Taste](../10_TASTE/README.md) | อาหาร | 🟨 |
+| [09 Game](../09_GAME/README.md) | เกม | ✅ |
+| [10 Taste](../10_TASTE/README.md) | อาหาร | ✅ |

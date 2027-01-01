@@ -13,7 +13,7 @@ created: 2026-12-30
 
 An Obsidian vault about making things and looking at them closely, from words to taste. It holds what I need to know to finish a piece of my own, and to say why somebody else's piece works.
 
-> **Status:** 🟨 growing. Every folder has a README. Done: [the domains of creativity](00_CREATIVE/01_domains-of-creativity.md) and the histories of [Words](01_WORD/README.md), [Sound](02_SOUND/README.md), [Stage](03_STAGE/README.md), [Still image](04_STILL_IMAGE/README.md), [Moving image](05_MOVING_IMAGE/README.md), [Object](06_OBJECT/README.md), [Space](07_SPACE/README.md) and [Useful thing](08_USEFUL_THING/README.md) (2027-01-01). The other domains still hold topics and short notes, and their histories come one at a time.
+> **Status:** 🟨 growing. Every folder has a README, and all ten domains now have their long history (2027-01-01): [Words](01_WORD/README.md), [Sound](02_SOUND/README.md), [Stage](03_STAGE/README.md), [Still image](04_STILL_IMAGE/README.md), [Moving image](05_MOVING_IMAGE/README.md), [Object](06_OBJECT/README.md), [Space](07_SPACE/README.md), [Useful thing](08_USEFUL_THING/README.md), [Game](09_GAME/README.md) and [Taste](10_TASTE/README.md). Start with [the domains of creativity](00_CREATIVE/01_domains-of-creativity.md). Form folders come later, when a piece needs one.
 
 ## Pre-flight: set up `~/knowledge_base`
 
@@ -64,11 +64,11 @@ One general folder first, then ten domains, then the packs. The cut between doma
 | [`06_OBJECT/`](06_OBJECT/README.md) | Objects, งานปั้นและงานฝีมือ | Sculpture, pottery, carving, textile, jewellery | ✅ |
 | [`07_SPACE/`](07_SPACE/README.md) | Spaces, สถาปัตยกรรม | Buildings, interiors, gardens | ✅ |
 | [`08_USEFUL_THING/`](08_USEFUL_THING/README.md) | Useful things, งานออกแบบ | Graphic, **brand**, product and fashion design | ✅ |
-| [`09_GAME/`](09_GAME/README.md) | Games, เกม | Video games, board games, tabletop campaigns | 🟨 |
-| [`10_TASTE/`](10_TASTE/README.md) | Taste, อาหาร | Dishes, menus, drinks | 🟨 |
+| [`09_GAME/`](09_GAME/README.md) | Games, เกม | Video games, board games, tabletop campaigns | ✅ |
+| [`10_TASTE/`](10_TASTE/README.md) | Taste, อาหาร | Dishes, menus, drinks | ✅ |
 | [`99_PACK/`](99_PACK/README.md) | for ghost-writer | Interview questions, shapes and checklists | 🟨 |
 
-🟨 in progress: topics and short notes only · ✅ history written and checked. The numbers are labels, not a ranking.
+🟨 in progress · ✅ written and checked. The numbers are labels, not a ranking.
 
 Ten is a choice, not a discovery. Published maps count anything from 5 to 15, and [the domain map](00_CREATIVE/01_domains-of-creativity.md) shows how this one was made.
 
@@ -76,7 +76,7 @@ Ten is a choice, not a discovery. Published maps count anything from 5 to 15, an
 
 ```text
 NN_DOMAIN/
-├── README.md            ← the domain: topics now, its long history later
+├── README.md            ← the domain: its long history
 └── <form>/              ← film, photography, brand: only when a piece needs it
     ├── 00_overview.md   ← what it is, roles, key terms, history
     ├── 00_respond.md    ← how to look or listen closely, and how to judge
